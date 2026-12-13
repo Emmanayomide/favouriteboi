@@ -3,7 +3,7 @@ import { ArrowUpRight, Menu, X, Workflow, Layers, CalendarDays, Plug, Bot, BarCh
 
 const WHATSAPP = 'https://wa.me/2347075246775';
 const EMAIL = 'mailto:emmanayomide27@gmail.com';
-const asset = (name: string) => \`\${import.meta.env.BASE_URL}assets/\${name}\`;
+const asset = (name: string) => `${import.meta.env.BASE_URL}assets/${name}`;
 
 const capabilities = [
   { n:'01', icon:Workflow, title:'CRM foundations', text:'A clear home for every contact, conversation and opportunity.', detail:'GoHighLevel setup · Pipelines · Contact structure' },
