@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { ArrowUpRight, Menu, X, Workflow, Layers, CalendarDays, Plug, Bot, BarChart3, Linkedin, Mail, MessageCircle, ExternalLink, CheckCircle2, ArrowDownRight, MoveUpRight, Zap, Target, Route, Gauge, Sparkles } from 'lucide-react';
+import { ArrowUpRight, Menu, X, Workflow, Layers, CalendarDays, Plug, Bot, BarChart3, Mail, MessageCircle, CheckCircle2, ArrowDownRight, MoveUpRight, Zap, Target, Route, Gauge, Sparkles } from 'lucide-react';
 
 const WHATSAPP = 'https://wa.me/2347075246775';
 const EMAIL = 'mailto:emmanayomide27@gmail.com';
@@ -130,7 +130,7 @@ function App() {
 
       <section className="about-v3">
         <div className="wrap about-v3-grid">
-          <div className="about-v3-image" data-reveal><img src={asset('emmanuel-ayomide-headshot.webp')} alt="Emmanuel Ayomide"/><div className="portrait-caption"><span>EMMANUEL AYOMIDE</span><small>GOHIGHLEVEL & CRM AUTOMATION SPECIALIST</small></div></div>
+          <div className="about-v3-image" data-reveal><img src={asset('emmanuel-ayomide-headshot.webp')} alt="Emmanuel Ayomide"/><div className="portrait-caption"><span>EMMANUEL AYOMIDE</span><small>GOHIGHLEVEL & CRM AUTOMATION EXPERT</small></div></div>
           <div className="about-v3-copy" data-reveal style={{'--reveal-delay':'140ms'} as React.CSSProperties}><p className="eyebrow">04 / THE PERSON BEHIND THE SYSTEMS</p><h2>Hands-on thinking.<br/><em>Practical execution.</em></h2><p>I'm Emmanuel, a GoHighLevel & CRM Automation Expert focused on making business processes easier to manage through thoughtful systems and automation.</p><p>My work is centred on GoHighLevel, supported by integrations and tools that help different parts of a customer journey work together. I value clear communication, careful testing and solutions that make sense for the people using them.</p><div className="about-v3-links"><a href="/favouriteboi/about/">More about me <ArrowUpRight size={15}/></a><a href={EMAIL}>Email <Mail size={13}/></a><a href={WHATSAPP} target="_blank" rel="noreferrer">WhatsApp <MessageCircle size={13}/></a></div></div>
         </div>
       </section>
