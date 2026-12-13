@@ -3,9 +3,6 @@ import { ArrowUpRight, Menu, X, Workflow, Layers, CalendarDays, Plug, Bot, BarCh
 
 const WHATSAPP = 'https://wa.me/2347075246775';
 const EMAIL = 'mailto:emmanayomide27@gmail.com';
-const LINKEDIN = 'https://www.linkedin.com/in/emmanuel-ayomide-2a2111414';
-const UPWORK = 'https://www.upwork.com/freelancers/~0177763eb9f5b6498c';
-const CALENDLY = 'https://calendly.com/emmanuelautomationhub/new-meeting';
 const asset = (name: string) => \`\${import.meta.env.BASE_URL}assets/\${name}\`;
 
 const capabilities = [
@@ -73,9 +70,9 @@ function App() {
         <div className="hero-v3-grid" aria-hidden="true"></div>
         <div className="hero-v3-inner wrap">
           <div className="hero-v3-copy">
-            <p className="eyebrow light-eyebrow" data-reveal>CRM STRATEGY · SYSTEMS · AUTOMATION</p>
+            <p className="eyebrow light-eyebrow" data-reveal>EMMANUEL AYOMIDE · GOHIGHLEVEL & CRM AUTOMATION EXPERT</p>
             <h1 data-reveal style={{'--reveal-delay':'100ms'} as React.CSSProperties}>Make every part of your <em>customer journey</em> work together.</h1>
-            <p className="hero-v3-intro" data-reveal style={{'--reveal-delay':'220ms'} as React.CSSProperties}>I design and build connected CRM and automation systems that help businesses capture enquiries, follow up consistently and manage the work behind every customer relationship.</p>
+            <p className="hero-v3-intro" data-reveal style={{'--reveal-delay':'220ms'} as React.CSSProperties}>I help businesses set up GoHighLevel and connected CRM automation systems to organise leads, respond consistently, manage pipelines and move customer conversations forward.</p>
             <div className="hero-v3-actions" data-reveal style={{'--reveal-delay':'340ms'} as React.CSSProperties}><a className="button primary light-button" href={WHATSAPP} target="_blank" rel="noreferrer">Discuss a project <ArrowUpRight size={17}/></a><a className="text-link light-link" href="#projects">Explore selected work <ArrowDownRight size={16}/></a></div>
             <div className="hero-v3-foot" data-reveal style={{'--reveal-delay':'460ms'} as React.CSSProperties}><span><i/> INDEPENDENT SPECIALIST</span><span>GOHIGHLEVEL-FOCUSED</span><span>REMOTE · WORLDWIDE</span></div>
           </div>
