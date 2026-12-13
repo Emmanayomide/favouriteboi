@@ -1,11 +1,8 @@
 import { useEffect, useState } from 'react';
-import { ArrowUpRight, Menu, X, Workflow, Layers, CalendarDays, Plug, Bot, BarChart3, Linkedin, Mail, MessageCircle, ExternalLink, CheckCircle2, ArrowDownRight, MoveUpRight, Zap, Target, Route, Gauge, Sparkles } from 'lucide-react';
+import { ArrowUpRight, Menu, X, Workflow, Layers, CalendarDays, Plug, Bot, BarChart3, Mail, MessageCircle, CheckCircle2, ArrowDownRight, MoveUpRight, Zap, Target, Route, Gauge, Sparkles } from 'lucide-react';
 
 const WHATSAPP = 'https://wa.me/2347075246775';
 const EMAIL = 'mailto:emmanayomide27@gmail.com';
-const LINKEDIN = 'https://www.linkedin.com/in/emmanuel-ayomide-2a2111414';
-const UPWORK = 'https://www.upwork.com/freelancers/~0177763eb9f5b6498c';
-const CALENDLY = 'https://calendly.com/emmanuelautomationhub/new-meeting';
 const asset = (name: string) => \`\${import.meta.env.BASE_URL}assets/\${name}\`;
 
 const capabilities = [
@@ -61,10 +58,10 @@ function App() {
   return <div className="site-shell home-motion" id="home">
     <div className="top-note"><span className="status-dot" /> Available for CRM and automation projects <span className="top-separator">·</span> Nigeria · Remote worldwide</div>
     <header className="site-header">
-      <a className="brand" href="#home" onClick={closeMenu}><span className="brand-symbol">EA<span>.</span></span><span><strong>EMMANUEL AYOMIDE</strong><small>CRM & BUSINESS AUTOMATION</small></span></a>
+      <a className="brand" href="#home" onClick={closeMenu}><span className="brand-symbol">EA<span>.</span></span><span><strong>EMMANUEL AYOMIDE</strong><small>GOHIGHLEVEL & CRM AUTOMATION</small></span></a>
       <button className="menu-toggle" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle navigation">{menuOpen ? <X /> : <Menu />}</button>
       <nav className={menuOpen ? 'main-nav open' : 'main-nav'} aria-label="Main navigation">
-        <a href="#home" onClick={closeMenu}>Home</a><a href="/favouriteboi/about/" onClick={closeMenu}>About</a><a href="#capabilities" onClick={closeMenu}>Expertise</a><a href="#projects" onClick={closeMenu}>Work</a><a href="/favouriteboi/testimonials/" onClick={closeMenu}>Feedback</a><a className="nav-contact" href="/favouriteboi/contact/" onClick={closeMenu}>Let’s talk <ArrowUpRight size={15}/></a>
+        <a href="#home" onClick={closeMenu}>Home</a><a href="/favouriteboi/about/" onClick={closeMenu}>About</a><a href="#capabilities" onClick={closeMenu}>Expertise</a><a href="#projects" onClick={closeMenu}>Work</a><a href="/favouriteboi/testimonials/" onClick={closeMenu}>Approach</a><a className="nav-contact" href="/favouriteboi/contact/" onClick={closeMenu}>Let’s talk <ArrowUpRight size={15}/></a>
       </nav>
     </header>
 
@@ -73,9 +70,9 @@ function App() {
         <div className="hero-v3-grid" aria-hidden="true"></div>
         <div className="hero-v3-inner wrap">
           <div className="hero-v3-copy">
-            <p className="eyebrow light-eyebrow" data-reveal>CRM STRATEGY · SYSTEMS · AUTOMATION</p>
+            <p className="eyebrow light-eyebrow" data-reveal>EMMANUEL AYOMIDE · GOHIGHLEVEL & CRM AUTOMATION EXPERT</p>
             <h1 data-reveal style={{'--reveal-delay':'100ms'} as React.CSSProperties}>Make every part of your <em>customer journey</em> work together.</h1>
-            <p className="hero-v3-intro" data-reveal style={{'--reveal-delay':'220ms'} as React.CSSProperties}>I design and build connected CRM and automation systems that help businesses capture enquiries, follow up consistently and manage the work behind every customer relationship.</p>
+            <p className="hero-v3-intro" data-reveal style={{'--reveal-delay':'220ms'} as React.CSSProperties}>I help businesses set up GoHighLevel and connected CRM automation systems to organise leads, respond consistently, manage pipelines and move customer conversations forward.</p>
             <div className="hero-v3-actions" data-reveal style={{'--reveal-delay':'340ms'} as React.CSSProperties}><a className="button primary light-button" href={WHATSAPP} target="_blank" rel="noreferrer">Discuss a project <ArrowUpRight size={17}/></a><a className="text-link light-link" href="#projects">Explore selected work <ArrowDownRight size={16}/></a></div>
             <div className="hero-v3-foot" data-reveal style={{'--reveal-delay':'460ms'} as React.CSSProperties}><span><i/> INDEPENDENT SPECIALIST</span><span>GOHIGHLEVEL-FOCUSED</span><span>REMOTE · WORLDWIDE</span></div>
           </div>
@@ -133,8 +130,8 @@ function App() {
 
       <section className="about-v3">
         <div className="wrap about-v3-grid">
-          <div className="about-v3-image" data-reveal><img src={asset('emmanuel-ayomide-headshot.webp')} alt="Emmanuel Ayomide"/><div className="portrait-caption"><span>EMMANUEL AYOMIDE</span><small>CRM & BUSINESS AUTOMATION SPECIALIST</small></div></div>
-          <div className="about-v3-copy" data-reveal style={{'--reveal-delay':'140ms'} as React.CSSProperties}><p className="eyebrow">04 / THE PERSON BEHIND THE SYSTEMS</p><h2>Hands-on thinking.<br/><em>Practical execution.</em></h2><p>I'm Emmanuel, an independent CRM & Business Automation Specialist focused on making business processes easier to manage through thoughtful systems and automation.</p><p>My work is centred on GoHighLevel, supported by integrations and tools that help different parts of a customer journey work together. I value clear communication, careful testing and solutions that make sense for the people using them.</p><div className="about-v3-links"><a href="/favouriteboi/about/">More about me <ArrowUpRight size={15}/></a><a href={LINKEDIN} target="_blank" rel="noreferrer">LinkedIn <ExternalLink size={13}/></a><a href={UPWORK} target="_blank" rel="noreferrer">Upwork <ExternalLink size={13}/></a></div></div>
+          <div className="about-v3-image" data-reveal><img src={asset('emmanuel-ayomide-headshot.webp')} alt="Emmanuel Ayomide"/><div className="portrait-caption"><span>EMMANUEL AYOMIDE</span><small>GOHIGHLEVEL & CRM AUTOMATION EXPERT</small></div></div>
+          <div className="about-v3-copy" data-reveal style={{'--reveal-delay':'140ms'} as React.CSSProperties}><p className="eyebrow">04 / THE PERSON BEHIND THE SYSTEMS</p><h2>Hands-on thinking.<br/><em>Practical execution.</em></h2><p>I'm Emmanuel, a GoHighLevel & CRM Automation Expert focused on making business processes easier to manage through thoughtful systems and automation.</p><p>My work is centred on GoHighLevel, supported by integrations and tools that help different parts of a customer journey work together. I value clear communication, careful testing and solutions that make sense for the people using them.</p><div className="about-v3-links"><a href="/favouriteboi/about/">More about me <ArrowUpRight size={15}/></a><a href={EMAIL}>Email <Mail size={13}/></a><a href={WHATSAPP} target="_blank" rel="noreferrer">WhatsApp <MessageCircle size={13}/></a></div></div>
         </div>
       </section>
 
@@ -143,7 +140,7 @@ function App() {
       <section className="closing-section" id="contact"><div className="closing-orb" aria-hidden="true"></div><div className="wrap closing-inner" data-reveal><p className="eyebrow light-eyebrow">HAVE A PROCESS TO IMPROVE?</p><h2>Let's make your<br/><em>systems work together.</em></h2><p>Tell me what you're trying to organise, automate or connect. We can start with the problem and work towards the right setup.</p><div className="closing-actions"><a className="button primary light-button" href={WHATSAPP} target="_blank" rel="noreferrer">Start a conversation <ArrowUpRight size={17}/></a><a className="closing-email" href={EMAIL}>Or email me <ArrowUpRight size={14}/></a></div></div></section>
     </main>
 
-    <footer className="footer"><div className="wrap footer-inner"><a className="brand" href="#home"><span className="brand-symbol">EA<span>.</span></span><span><strong>EMMANUEL AYOMIDE</strong><small>CRM & BUSINESS AUTOMATION</small></span></a><p>Practical CRM systems. Thoughtful automation.</p><div className="footer-social"><a href={LINKEDIN} aria-label="LinkedIn" target="_blank" rel="noreferrer"><Linkedin/></a><a href={UPWORK} aria-label="Upwork" target="_blank" rel="noreferrer"><ExternalLink/></a><a href={WHATSAPP} aria-label="WhatsApp" target="_blank" rel="noreferrer"><MessageCircle/></a><a href={EMAIL} aria-label="Email"><Mail/></a></div><small>© 2026 Emmanuel Ayomide</small></div></footer>
+    <footer className="footer"><div className="wrap footer-inner"><a className="brand" href="#home"><span className="brand-symbol">EA<span>.</span></span><span><strong>EMMANUEL AYOMIDE</strong><small>GOHIGHLEVEL & CRM AUTOMATION</small></span></a><p>Practical CRM systems. Thoughtful automation.</p><div className="footer-social"><a href={WHATSAPP} aria-label="WhatsApp" target="_blank" rel="noreferrer"><MessageCircle/></a><a href={EMAIL} aria-label="Email"><Mail/></a></div><small>© 2026 Emmanuel Ayomide</small></div></footer>
   </div>;
 }
 export default App;
